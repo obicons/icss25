@@ -1,0 +1,10 @@
+batteries
+ocamlfind
+menhirLib
+pprint
+ppx_deriving
+ppx_deriving_yojson
+process
+sedlex
+stdint
+zarith

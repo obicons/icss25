@@ -1,0 +1,4 @@
+lgpio==0.2.2.0
+gpiozero==2.0.1
+psutil==7.0.0
+pymodbus==2.5.3
